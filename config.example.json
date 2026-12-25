@@ -1,0 +1,15 @@
+{
+  "botToken": "COLLE_TON_BOT_TOKEN_ICI",
+  "guildId": "1585328706581303346",
+  "brandName": "POWER SERVICE",
+  "productName": "Power Service",
+  "version": "v2.0.3",
+  "websiteUrl": "https://power-service-two.vercel.app/",
+  "pricingUrl": "https://power-service-two.vercel.app/#tarifs",
+  "downloadUrl": "https://power-service-two.vercel.app/#telecharger",
+  "supportEmail": "godnadji@gmail.com",
+  "tagline": "Power Service v2.0.3 — Raccourcis clavier globaux, Enchères TikTok LIVE, Top Like, Top Donateur & 219 animations en 1 clic.",
+  "accentColor": "#3B82F6",
+  "secondaryColor": "#38BDF8",
+  "goldColor": "#FBBF24"
+}

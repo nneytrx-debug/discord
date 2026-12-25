@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: power-service-discord-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node bot.js
+    healthCheckPath: /health
+    envVars:
+      - key: CLOUD_MODE
+        value: "1"
+      - key: DISCORD_BOT_TOKEN
+        sync: false

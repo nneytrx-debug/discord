@@ -1,0 +1,13 @@
+{
+  "name": "discord-boutique-setup",
+  "version": "1.0.0",
+  "description": "Createur automatique de serveur Discord professionnel + Bot Tickets & Bienvenue pour vendre TikTok Live Encheres Studio",
+  "main": "bot.js",
+  "scripts": {
+    "setup": "node setup-server.js",
+    "bot": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0"
+  }
+}
